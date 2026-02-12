@@ -1,0 +1,44 @@
+{
+  "viewBox": "0 0 400 400",
+  "colors": {
+    "grass": "#2d8659",
+    "dirt": "#b8860b",
+    "baseLine": "#ffffff",
+    "base": "#ffffff",
+    "pitcherMound": "#c4a56e",
+    "background": "#1a5c3d"
+  },
+  "positions": {
+    "homePlate": { "x": 200, "y": 350 },
+    "firstBase": { "x": 290, "y": 260 },
+    "secondBase": { "x": 200, "y": 170 },
+    "thirdBase": { "x": 110, "y": 260 },
+    "pitcherMound": { "x": 200, "y": 260 }
+  },
+  "defensePositions": {
+    "pitcher": { "x": 200, "y": 260 },
+    "catcher": { "x": 200, "y": 360 },
+    "firstBase": { "x": 300, "y": 250 },
+    "secondBase": { "x": 220, "y": 200 },
+    "thirdBase": { "x": 100, "y": 250 },
+    "shortstop": { "x": 180, "y": 200 },
+    "leftField": { "x": 120, "y": 120 },
+    "centerField": { "x": 200, "y": 80 },
+    "rightField": { "x": 280, "y": 120 }
+  },
+  "ballPositions": {
+    "leftField": { "x": 120, "y": 100 },
+    "centerField": { "x": 200, "y": 60 },
+    "rightField": { "x": 280, "y": 100 },
+    "infield": { "x": 200, "y": 220 },
+    "foulLeft": { "x": 80, "y": 280 },
+    "foulRight": { "x": 320, "y": 280 }
+  },
+  "dimensions": {
+    "baseSize": 8,
+    "playerRadius": 8,
+    "ballRadius": 6,
+    "infieldRadius": 120,
+    "outfieldRadius": 280
+  }
+}

@@ -1,0 +1,418 @@
+[
+  {
+    "id": 1,
+    "level": "beginner",
+    "title": "触垒规则 - 飞球接住",
+    "description": "三垒有跑者，1人出局。击球手打出飞向右外野的飞球被接住。",
+    "fieldState": {
+      "outs": 1,
+      "inning": "上半局",
+      "runners": {
+        "third": { "team": "away", "canTag": true }
+      },
+      "defense": ["rightField", "thirdBase", "catcher"],
+      "ballLocation": { "position": "rightField", "type": "flyBall" }
+    },
+    "question": "三垒跑者应该怎么做？",
+    "choices": [
+      { "id": "a", "text": "立即往本垒跑", "correct": false, "feedback": "不正确。飞球被接住时，跑者必须先触垒（回到垒包），等球被接住后才能出发。" },
+      { "id": "b", "text": "在三垒触垒，接球后再跑", "correct": true, "feedback": "正确！跑者必须触垒（回到垒包），等球被接住后才能尝试得分。这叫做'触垒跑'（Tag Up）。" },
+      { "id": "c", "text": "留在三垒不动", "correct": false, "feedback": "不是最佳选择。虽然留在垒上是安全的，但跑者可以触垒后尝试得分，特别是在外野飞球的情况下。" },
+      { "id": "d", "text": "跑回二垒", "correct": false, "feedback": "不正确。跑者不需要往后退，应该触垒等待球被接住后向前跑。" }
+    ],
+    "ruleExplanation": {
+      "title": "触垒规则 (Tag Up Rule)",
+      "content": "当飞球被接住时，垒上的跑者必须'触垒'（Tag Up）才能前进。触垒的意思是跑者必须回到垒包，等球被接住后才能出发前进到下一垒。",
+      "officialRule": "MLB Official Rules 5.09(a)(1)",
+      "tags": ["触垒", "飞球", "跑垒"]
+    }
+  },
+  {
+    "id": 2,
+    "level": "intermediate",
+    "title": "内野飞球规则",
+    "description": "一垒和二垒有跑者，0人出局。击球手打出内野飞球，二垒手在内野位置接球。",
+    "fieldState": {
+      "outs": 0,
+      "inning": "下半局",
+      "runners": {
+        "first": { "team": "home", "canTag": false },
+        "second": { "team": "home", "canTag": false }
+      },
+      "defense": ["secondBase", "shortstop", "pitcher"],
+      "ballLocation": { "position": "infield", "type": "flyBall" }
+    },
+    "question": "裁判会如何判决？",
+    "choices": [
+      { "id": "a", "text": "正常接球，跑者必须触垒", "correct": false, "feedback": "不正确。这是内野飞球规则的情况，有特殊判决。" },
+      { "id": "b", "text": "宣告击球手出局，跑者不强迫进垒", "correct": true, "feedback": "正确！裁判会宣告'内野飞球'（Infield Fly），击球手自动出局，跑者可以选择是否前进。" },
+      { "id": "c", "text": "所有跑者必须前进一垒", "correct": false, "feedback": "不正确。内野飞球规则的目的就是防止防守方利用故意漏接获得双杀。" },
+      { "id": "d", "text": "击球手和所有跑者都出局", "correct": false, "feedback": "不正确。只有击球手出局，跑者可以选择是否前进。" }
+    ],
+    "ruleExplanation": {
+      "title": "内野飞球规则 (Infield Fly Rule)",
+      "content": "内野飞球规则用于保护进攻方。当少于2人出局、一垒和二垒有跑者、内野手可以轻松接球时启动。裁判宣告'内野飞球'，击球手自动出局，跑者不强迫进垒。",
+      "officialRule": "MLB Official Rules 5.09(a)(5)",
+      "tags": ["内野飞球", "特殊规则", "保护进攻"]
+    }
+  },
+  {
+    "id": 3,
+    "level": "beginner",
+    "title": "强迫进垒",
+    "description": "一垒有跑者，0人出局。击球手打出滚地球到游击手位置。",
+    "fieldState": {
+      "outs": 0,
+      "inning": "上半局",
+      "runners": {
+        "first": { "team": "away", "canTag": false }
+      },
+      "defense": ["shortstop", "secondBase", "firstBase"],
+      "ballLocation": { "position": "infield", "type": "groundBall" }
+    },
+    "question": "防守方最可能完成什么？",
+    "choices": [
+      { "id": "a", "text": "触杀一垒跑者", "correct": false, "feedback": "不是最优选择。由于跑者被强迫进垒，防守方只需要封杀（触碰垒包）。" },
+      { "id": "b", "text": "传到二垒再传一垒，完成双杀", "correct": true, "feedback": "正确！这是经典的双杀球。游击手传球到二垒封杀一垒跑者，然后传球到一垒封杀击球手。" },
+      { "id": "c", "text": "直接传一垒封杀击球手", "correct": false, "feedback": "这只能让击球手出局。虽然正确，但不是最佳选择，因为有机会完成双杀。" },
+      { "id": "d", "text": "传到本垒阻止得分", "correct": false, "feedback": "不正确。一垒跑者还没到本垒，不需要传本垒。" }
+    ],
+    "ruleExplanation": {
+      "title": "强迫进垒与双杀 (Force Play & Double Play)",
+      "content": "强迫进垒是指击球手成为跑者后，原垒上的跑者必须前进。这种情况下，防守方只需持球触碰垒包即可让跑者出局。双杀是在一次打击中让两名跑者出局。",
+      "officialRule": "MLB Official Rules 5.09(b)(6)",
+      "tags": ["强迫进垒", "双杀", "封杀"]
+    }
+  },
+  {
+    "id": 4,
+    "level": "advanced",
+    "title": "妨碍跑垒",
+    "description": "二垒有跑者，击球手打出中外野安打。二垒跑者跑向三垒时，三垒手没有球却挡住跑垒路线。",
+    "fieldState": {
+      "outs": 1,
+      "inning": "下半局",
+      "runners": {
+        "second": { "team": "home", "canTag": false }
+      },
+      "defense": ["centerField", "thirdBase", "secondBase"],
+      "ballLocation": { "position": "centerField", "type": "groundBall" }
+    },
+    "question": "裁判应该如何判决？",
+    "choices": [
+      { "id": "a", "text": "跑者出局，因为没有避开防守球员", "correct": false, "feedback": "不正确。防守球员如果没有球，不能阻挡跑垒路线，这是妨碍跑垒。" },
+      { "id": "b", "text": "宣告妨碍跑垒，跑者安全上三垒", "correct": true, "feedback": "正确！这是防守妨碍跑垒（Obstruction）。裁判会让跑者安全到达他本来可以到达的垒包。" },
+      { "id": "c", "text": "继续比赛，没有妨碍", "correct": false, "feedback": "不正确。防守球员没有球却阻挡跑垒路线，这违反了规则。" },
+      { "id": "d", "text": "重新打击", "correct": false, "feedback": "不正确。妨碍跑垒的判决是给跑者安全到垒，不需要重新打击。" }
+    ],
+    "ruleExplanation": {
+      "title": "妨碍跑垒 (Obstruction)",
+      "content": "妨碍跑垒是指防守球员在没有球或不在处理球的过程中，阻碍跑者的跑垒。裁判会宣告妨碍，跑者被判安全到达本可以到达的垒包。",
+      "officialRule": "MLB Official Rules 6.01(h)",
+      "tags": ["妨碍", "防守犯规", "跑垒保护"]
+    }
+  },
+  {
+    "id": 5,
+    "level": "intermediate",
+    "title": "盗垒规则",
+    "description": "一垒有跑者，1人出局。投手投球时，跑者起跑盗二垒。击球手挥棒落空，捕手传球到二垒。",
+    "fieldState": {
+      "outs": 1,
+      "inning": "上半局",
+      "runners": {
+        "first": { "team": "away", "canTag": false }
+      },
+      "defense": ["catcher", "secondBase", "pitcher"],
+      "ballLocation": { "position": "infield", "type": "groundBall" }
+    },
+    "question": "如果捕手传球在跑者到达前触碰二垒，结果如何？",
+    "choices": [
+      { "id": "a", "text": "跑者出局", "correct": false, "feedback": "不完全正确。在盗垒的情况下，需要防守球员持球触杀跑者，而不是只触碰垒包。" },
+      { "id": "b", "text": "防守球员必须持球触杀跑者", "correct": true, "feedback": "正确！盗垒不是强迫进垒，所以防守方必须持球触杀跑者才能让他出局。" },
+      { "id": "c", "text": "跑者自动安全", "correct": false, "feedback": "不正确。防守方仍然可以持球触杀跑者让他出局。" },
+      { "id": "d", "text": "跑者必须回到一垒", "correct": false, "feedback": "不正确。跑者可以继续前进到二垒，防守方需要触杀他。" }
+    ],
+    "ruleExplanation": {
+      "title": "盗垒规则 (Stolen Base)",
+      "content": "盗垒是跑者在投手投球时尝试前进到下一垒。不属于强迫进垒，所以防守方必须触杀跑者。如果跑者在被触杀前触碰垒包，就算安全上垒。",
+      "officialRule": "MLB Official Rules 5.05(b)(3)",
+      "tags": ["盗垒", "触杀", "跑垒策略"]
+    }
+  },
+  {
+    "id": 6,
+    "level": "beginner",
+    "title": "界外球规则",
+    "description": "击球手打出沿着一垒边线的滚地球，球在一垒垒包前越过边线进入界外区域。",
+    "fieldState": {
+      "outs": 1,
+      "inning": "上半局",
+      "runners": {},
+      "defense": ["firstBase", "pitcher", "catcher"],
+      "ballLocation": { "position": "foulRight", "type": "groundBall" }
+    },
+    "question": "裁判应该如何判决？",
+    "choices": [
+      { "id": "a", "text": "界内球，比赛继续", "correct": false, "feedback": "不正确。球在通过垒包前就进入界外区域了。" },
+      { "id": "b", "text": "界外球，继续打击", "correct": true, "feedback": "正确！滚地球在通过一垒或三垒前进入界外区域就是界外球，击球手继续打击。" },
+      { "id": "c", "text": "击球手出局", "correct": false, "feedback": "不正确。界外球不算出局，除非是两好球后的界外球被接住。" },
+      { "id": "d", "text": "重新投球", "correct": false, "feedback": "不正确。界外球算一次好球（除非已经是两好球），击球手继续打击。" }
+    ],
+    "ruleExplanation": {
+      "title": "界外球规则 (Foul Ball)",
+      "content": "界外球是指球落在界外区域或滚地球在通过一垒/三垒前进入界外。界外球算一次好球（两好球除外）。如果飞球被接住算出局。",
+      "officialRule": "MLB Official Rules 5.09(a)(7)",
+      "tags": ["界外球", "边线", "好球"]
+    }
+  },
+  {
+    "id": 7,
+    "level": "intermediate",
+    "title": "投手犯规 - 投手丘投球",
+    "description": "投手站在投手丘上，一垒有跑者。投手开始投球动作后，突然停止并传球到一垒。",
+    "fieldState": {
+      "outs": 0,
+      "inning": "下半局",
+      "runners": {
+        "first": { "team": "home", "canTag": false }
+      },
+      "defense": ["pitcher", "firstBase", "catcher"],
+      "ballLocation": { "position": "infield", "type": "groundBall" }
+    },
+    "question": "裁判应该如何判决？",
+    "choices": [
+      { "id": "a", "text": "合法牵制，继续比赛", "correct": false, "feedback": "不正确。投手开始投球动作后必须完成投球，不能中途停止传球。" },
+      { "id": "b", "text": "投手犯规，跑者进一垒", "correct": true, "feedback": "正确！这是投手犯规（Balk）。投手开始投球动作后不能中途停止，所有跑者进一垒。" },
+      { "id": "c", "text": "死球，重新投球", "correct": false, "feedback": "不正确。投手犯规不是死球，而是判罚跑者进垒。" },
+      { "id": "d", "text": "击球手保送", "correct": false, "feedback": "不正确。投手犯规只影响跑者，不直接影响击球手。" }
+    ],
+    "ruleExplanation": {
+      "title": "投手犯规 (Balk)",
+      "content": "投手犯规是指投手在投球时违反规则的行为，如开始投球动作后停止、假装传球等。判罚是所有跑者自动进一垒。这是为了防止投手欺骗跑者。",
+      "officialRule": "MLB Official Rules 6.02(a)",
+      "tags": ["投手犯规", "牵制", "投球规则"]
+    }
+  },
+  {
+    "id": 8,
+    "level": "advanced",
+    "title": "跑垒员妨碍",
+    "description": "满垒，1人出局。击球手打出内野滚地球。三垒跑者跑向本垒时故意碰撞捕手。",
+    "fieldState": {
+      "outs": 1,
+      "inning": "下半局",
+      "runners": {
+        "first": { "team": "home", "canTag": false },
+        "second": { "team": "home", "canTag": false },
+        "third": { "team": "home", "canTag": false }
+      },
+      "defense": ["catcher", "pitcher", "thirdBase"],
+      "ballLocation": { "position": "infield", "type": "groundBall" }
+    },
+    "question": "裁判应该如何判决？",
+    "choices": [
+      { "id": "a", "text": "得分有效，继续比赛", "correct": false, "feedback": "不正确。跑者故意碰撞防守球员是妨碍行为。" },
+      { "id": "b", "text": "跑者出局，球成死球", "correct": true, "feedback": "正确！这是跑垒员妨碍。跑者出局，球成死球，其他跑者回到原垒。如果是双杀情况，击球手也出局。" },
+      { "id": "c", "text": "驱逐跑者出场", "correct": false, "feedback": "不完全正确。虽然可能被驱逐，但首先要判跑者出局。" },
+      { "id": "d", "text": "重新打击", "correct": false, "feedback": "不正确。妨碍判决是跑者出局，不需要重新打击。" }
+    ],
+    "ruleExplanation": {
+      "title": "跑垒员妨碍 (Runner Interference)",
+      "content": "跑垒员妨碍是指跑者故意妨碍防守球员接球或传球。判罚是跑者出局，球成死球。如果是明显的双杀情况，裁判可以判两人出局。",
+      "officialRule": "MLB Official Rules 6.01(a)(10)",
+      "tags": ["妨碍", "跑者犯规", "碰撞"]
+    }
+  },
+  {
+    "id": 9,
+    "level": "beginner",
+    "title": "三振出局",
+    "description": "击球手面对2好球1坏球的球数。投手投出第三个好球，击球手挥棒落空。",
+    "fieldState": {
+      "outs": 2,
+      "inning": "上半局",
+      "runners": {},
+      "defense": ["pitcher", "catcher"],
+      "ballLocation": { "position": "infield", "type": "groundBall" }
+    },
+    "question": "击球手的结果是什么？",
+    "choices": [
+      { "id": "a", "text": "击球手出局，半局结束", "correct": false, "feedback": "几乎正确，但要看捕手是否接住球。如果捕手漏接，击球手可以跑一垒。" },
+      { "id": "b", "text": "如果捕手接住球，击球手出局", "correct": true, "feedback": "正确！第三个好球后，如果捕手接住球（或者一垒有人且少于2出局），击球手直接出局。" },
+      { "id": "c", "text": "重新投球", "correct": false, "feedback": "不正确。三个好球后击球手三振，不会重新投球。" },
+      { "id": "d", "text": "击球手保送上一垒", "correct": false, "feedback": "不正确。保送需要四个坏球，这是三个好球的三振。" }
+    ],
+    "ruleExplanation": {
+      "title": "三振与落地三振 (Strikeout & Dropped Third Strike)",
+      "content": "三个好球后击球手三振出局。但如果第三个好球捕手漏接，且一垒没人或已有2出局，击球手可以尝试跑上一垒。这叫'落地三振'规则。",
+      "officialRule": "MLB Official Rules 5.05(a)(2)",
+      "tags": ["三振", "好球", "出局"]
+    }
+  },
+  {
+    "id": 10,
+    "level": "intermediate",
+    "title": "挥棒妨碍",
+    "description": "一垒有跑者正在盗二垒。击球手挥棒时不小心碰到捕手的手套，影响了捕手传球。",
+    "fieldState": {
+      "outs": 0,
+      "inning": "上半局",
+      "runners": {
+        "first": { "team": "away", "canTag": false }
+      },
+      "defense": ["catcher", "pitcher", "secondBase"],
+      "ballLocation": { "position": "infield", "type": "groundBall" }
+    },
+    "question": "裁判应该如何判决？",
+    "choices": [
+      { "id": "a", "text": "继续比赛，盗垒有效", "correct": false, "feedback": "不正确。击球手妨碍了捕手传球，这是违规行为。" },
+      { "id": "b", "text": "击球手出局，跑者回一垒", "correct": true, "feedback": "正确！这是击球手妨碍。击球手出局，球成死球，跑者必须回到原垒。" },
+      { "id": "c", "text": "击球手和跑者都出局", "correct": false, "feedback": "不正确。只有击球手出局，跑者回到原垒。" },
+      { "id": "d", "text": "重新投球", "correct": false, "feedback": "不正确。妨碍判决后击球手直接出局。" }
+    ],
+    "ruleExplanation": {
+      "title": "击球手妨碍 (Batter Interference)",
+      "content": "击球手妨碍是指击球手在打击时妨碍捕手接球或传球。判罚是击球手出局，球成死球，跑者回到原垒。这保护了防守方的正常防守。",
+      "officialRule": "MLB Official Rules 6.03(a)(3)",
+      "tags": ["妨碍", "击球手犯规", "盗垒"]
+    }
+  },
+  {
+    "id": 11,
+    "level": "beginner",
+    "title": "保送规则",
+    "description": "球数来到3球2好球。投手投出第四个坏球，击球手没有挥棒。",
+    "fieldState": {
+      "outs": 1,
+      "inning": "下半局",
+      "runners": {},
+      "defense": ["pitcher", "catcher"],
+      "ballLocation": { "position": "infield", "type": "groundBall" }
+    },
+    "question": "击球手的结果是什么？",
+    "choices": [
+      { "id": "a", "text": "继续打击", "correct": false, "feedback": "不正确。四个坏球后击球手获得保送。" },
+      { "id": "b", "text": "保送上一垒", "correct": true, "feedback": "正确！四个坏球后，击球手获得保送（四坏球），可以安全走上一垒。" },
+      { "id": "c", "text": "出局", "correct": false, "feedback": "不正确。坏球不会让击球手出局。" },
+      { "id": "d", "text": "直接得分", "correct": false, "feedback": "不正确。保送只能上一垒，不是直接得分。" }
+    ],
+    "ruleExplanation": {
+      "title": "保送 (Base on Balls/Walk)",
+      "content": "当投手投出四个坏球时，击球手获得保送，可以安全走上一垒。如果垒上有人被强迫进垒，他们也随之进一垒。这是投手控球不佳的惩罚。",
+      "officialRule": "MLB Official Rules 5.05(b)(1)",
+      "tags": ["保送", "四坏球", "上垒"]
+    }
+  },
+  {
+    "id": 12,
+    "level": "advanced",
+    "title": "妨碍打击 - 捕手",
+    "description": "满球数（3球2好球），投手投球。捕手站位太靠前，妨碍了击球手的挥棒空间。",
+    "fieldState": {
+      "outs": 2,
+      "inning": "上半局",
+      "runners": {
+        "third": { "team": "away", "canTag": false }
+      },
+      "defense": ["catcher", "pitcher", "thirdBase"],
+      "ballLocation": { "position": "infield", "type": "groundBall" }
+    },
+    "question": "裁判应该如何判决？",
+    "choices": [
+      { "id": "a", "text": "继续比赛，没有妨碍", "correct": false, "feedback": "不正确。捕手妨碍了击球手的挥棒空间，这是违规。" },
+      { "id": "b", "text": "击球手保送上一垒", "correct": true, "feedback": "正确！这是捕手妨碍打击。击球手获得保送上一垒，如果三垒有人会被强迫得分。" },
+      { "id": "c", "text": "捕手出局", "correct": false, "feedback": "不正确。防守球员不会因为妨碍而出局，但击球手获得保送。" },
+      { "id": "d", "text": "重新投球", "correct": false, "feedback": "不正确。妨碍打击的判罚是击球手保送，不是重新投球。" }
+    ],
+    "ruleExplanation": {
+      "title": "捕手妨碍打击 (Catcher Interference)",
+      "content": "捕手妨碍打击是指捕手的手套、身体或装备妨碍了击球手挥棒。判罚是击球手自动保送上一垒，所有被强迫进垒的跑者也进一垒。",
+      "officialRule": "MLB Official Rules 6.01(c)",
+      "tags": ["妨碍打击", "捕手犯规", "保送"]
+    }
+  },
+  {
+    "id": 13,
+    "level": "intermediate",
+    "title": "申诉出局",
+    "description": "二垒有跑者。击球手打出安打，二垒跑者跑向三垒但忘记触碰三垒垒包，直接跑回本垒得分。",
+    "fieldState": {
+      "outs": 1,
+      "inning": "下半局",
+      "runners": {
+        "second": { "team": "home", "canTag": false }
+      },
+      "defense": ["centerField", "thirdBase", "catcher"],
+      "ballLocation": { "position": "centerField", "type": "groundBall" }
+    },
+    "question": "防守方应该怎么做？",
+    "choices": [
+      { "id": "a", "text": "得分有效，无法改变", "correct": false, "feedback": "不正确。如果防守方申诉，跑者会被判出局。" },
+      { "id": "b", "text": "持球触碰三垒并申诉，跑者出局", "correct": true, "feedback": "正确！防守方可以持球触碰三垒并向裁判申诉跑者漏踩垒包。裁判确认后判跑者出局，得分无效。" },
+      { "id": "c", "text": "追赶跑者触杀", "correct": false, "feedback": "不是最佳方法。只需要持球触碰被漏踩的垒包并申诉即可。" },
+      { "id": "d", "text": "向裁判抗议", "correct": false, "feedback": "不完全正确。除了抗议，还需要持球触碰被漏踩的垒包进行申诉。" }
+    ],
+    "ruleExplanation": {
+      "title": "申诉出局 (Appeal Play)",
+      "content": "申诉出局是指防守方发现进攻方违规（如漏踩垒包、提前离垒等），在球仍是活球时持球触碰相关垒包并向裁判申诉。裁判确认后判跑者出局。",
+      "officialRule": "MLB Official Rules 5.09(c)",
+      "tags": ["申诉", "漏踩垒包", "跑垒违规"]
+    }
+  },
+  {
+    "id": 14,
+    "level": "beginner",
+    "title": "安打与失误",
+    "description": "击球手打出滚地球到游击手。游击手接球后传向一垒，但传球太高，一垒手没接住，击球手安全上垒。",
+    "fieldState": {
+      "outs": 0,
+      "inning": "上半局",
+      "runners": {},
+      "defense": ["shortstop", "firstBase", "secondBase"],
+      "ballLocation": { "position": "infield", "type": "groundBall" }
+    },
+    "question": "记录员应该如何记录？",
+    "choices": [
+      { "id": "a", "text": "记为安打", "correct": false, "feedback": "不正确。虽然击球手上垒了，但这是防守失误造成的。" },
+      { "id": "b", "text": "记为失误", "correct": true, "feedback": "正确！游击手传球失误导致击球手上垒，应该记录为失误，不计入安打。" },
+      { "id": "c", "text": "记为出局", "correct": false, "feedback": "不正确。击球手成功上垒了。" },
+      { "id": "d", "text": "记为保送", "correct": false, "feedback": "不正确。保送是四个坏球，这是防守失误。" }
+    ],
+    "ruleExplanation": {
+      "title": "安打与失误的判定",
+      "content": "安打是指击球手凭借自己的打击能力安全上垒。如果是因为防守方失误才上垒，应记录为失误而不是安打。这影响击球手的打击率统计。",
+      "officialRule": "MLB Official Rules 9.12",
+      "tags": ["安打", "失误", "记录规则"]
+    }
+  },
+  {
+    "id": 15,
+    "level": "intermediate",
+    "title": "故意四坏球",
+    "description": "2出局，二三垒有人，球数2球1好球。下一棒是强打者。防守方想要故意保送击球手。",
+    "fieldState": {
+      "outs": 2,
+      "inning": "下半局",
+      "runners": {
+        "second": { "team": "home", "canTag": false },
+        "third": { "team": "home", "canTag": false }
+      },
+      "defense": ["pitcher", "catcher", "firstBase"],
+      "ballLocation": { "position": "infield", "type": "groundBall" }
+    },
+    "question": "防守方可以怎么做？",
+    "choices": [
+      { "id": "a", "text": "必须投完四个坏球", "correct": false, "feedback": "不完全正确。虽然可以这样做，但现在有更简单的方法。" },
+      { "id": "b", "text": "教练可以直接示意故意保送", "correct": true, "feedback": "正确！2017年起，教练可以直接向裁判示意故意保送，不需要投球，击球手直接上一垒。" },
+      { "id": "c", "text": "不能故意保送", "correct": false, "feedback": "不正确。故意保送是合法的战术。" },
+      { "id": "d", "text": "必须向裁判申请", "correct": false, "feedback": "不完全准确。教练只需示意即可，不需要正式申请。" }
+    ],
+    "ruleExplanation": {
+      "title": "故意保送 (Intentional Walk)",
+      "content": "故意保送是一种战术，避免让强打者打击。2017年规则修改后，教练可以直接向裁判示意故意保送，不需要投四个坏球，击球手直接上一垒。",
+      "officialRule": "MLB Official Rules 5.05(b)(1)",
+      "tags": ["故意保送", "战术", "规则变更"]
+    }
+  }
+]

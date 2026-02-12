@@ -1,0 +1,236 @@
+/* 响应式设计 */
+
+/* 平板设备 */
+@media (max-width: 1024px) {
+  .game-screen {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .field-container {
+    position: static;
+  }
+
+  .header h1 {
+    font-size: 1.8rem;
+  }
+}
+
+/* 移动设备 */
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+
+  .header {
+    padding: 15px 0;
+    margin-bottom: 20px;
+  }
+
+  .header h1 {
+    font-size: 1.5rem;
+  }
+
+  .header p {
+    font-size: 0.9rem;
+  }
+
+  /* 欢迎屏幕 */
+  .welcome-screen {
+    padding: 40px 15px;
+  }
+
+  .welcome-screen h2 {
+    font-size: 1.8rem;
+  }
+
+  .welcome-screen p {
+    font-size: 1rem;
+  }
+
+  .welcome-screen li {
+    font-size: 1rem;
+  }
+
+  /* 游戏屏幕 */
+  .field-container,
+  .question-container {
+    padding: 15px;
+  }
+
+  .scenario-info h2 {
+    font-size: 1.2rem;
+  }
+
+  .scenario-info p {
+    font-size: 0.9rem;
+  }
+
+  .question h3 {
+    font-size: 1.1rem;
+  }
+
+  .choice-button {
+    padding: 12px 15px;
+    font-size: 0.95rem;
+  }
+
+  /* 按钮 */
+  .button {
+    padding: 12px 30px;
+    font-size: 1rem;
+  }
+
+  /* 进度和得分 */
+  .progress-score {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+
+  .score-display {
+    text-align: center;
+    font-size: 1.1rem;
+  }
+
+  /* 反馈和解释面板 */
+  .feedback-panel,
+  .explanation-panel {
+    padding: 15px;
+  }
+
+  .explanation-panel h4 {
+    font-size: 1.1rem;
+  }
+
+  .explanation-panel p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  /* 完成屏幕 */
+  .completion-screen {
+    padding: 40px 15px;
+  }
+
+  .completion-screen h2 {
+    font-size: 1.8rem;
+  }
+
+  .completion-stats {
+    padding: 30px 20px;
+  }
+
+  .final-score {
+    font-size: 2.5rem;
+  }
+
+  .final-percentage {
+    font-size: 1.2rem;
+  }
+
+  .final-message {
+    font-size: 1.1rem;
+  }
+}
+
+/* 小屏幕移动设备 */
+@media (max-width: 480px) {
+  .header h1 {
+    font-size: 1.3rem;
+  }
+
+  .welcome-screen h2 {
+    font-size: 1.5rem;
+  }
+
+  .welcome-screen p {
+    font-size: 0.9rem;
+  }
+
+  .scenario-info h2 {
+    font-size: 1.1rem;
+  }
+
+  .question h3 {
+    font-size: 1rem;
+  }
+
+  .choice-button {
+    padding: 10px 12px;
+    font-size: 0.9rem;
+  }
+
+  .button {
+    padding: 10px 25px;
+    font-size: 0.95rem;
+  }
+
+  .completion-screen h2 {
+    font-size: 1.5rem;
+  }
+
+  .final-score {
+    font-size: 2rem;
+  }
+
+  .final-percentage,
+  .final-message {
+    font-size: 1rem;
+  }
+}
+
+/* 横屏模式优化 */
+@media (max-height: 600px) and (orientation: landscape) {
+  .welcome-screen,
+  .completion-screen {
+    padding: 20px 15px;
+  }
+
+  .welcome-screen h2,
+  .completion-screen h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+
+  .welcome-screen p {
+    margin-bottom: 20px;
+  }
+
+  .welcome-screen ul {
+    margin-bottom: 20px;
+  }
+
+  .button {
+    padding: 10px 30px;
+  }
+
+  .completion-stats {
+    padding: 20px;
+  }
+
+  .final-score {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+}
+
+/* 触摸设备优化 */
+@media (hover: none) and (pointer: coarse) {
+  .choice-button:hover:not(:disabled) {
+    transform: none;
+  }
+
+  .choice-button:active:not(:disabled) {
+    transform: scale(0.98);
+    background: #1e3a8a30;
+  }
+
+  .button:hover {
+    transform: none;
+  }
+
+  .button:active {
+    transform: scale(0.98);
+  }
+}
